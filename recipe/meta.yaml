@@ -3,7 +3,7 @@
 
 package:
   name: r-pmcmrplus
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9825a69aa1b708a736bd19cca2c5fbaf4671f34249bfb18c9fed9c5882801df5
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
